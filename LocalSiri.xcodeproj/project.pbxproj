@@ -1,0 +1,535 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05055AF480E9151F7850474B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0C2B00543B4BA8CB48A2D424 /* Assets.xcassets */; };
+		082A8AF1E30D73F77E147CB1 /* AudioLevel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD67E8290999435ACCDAF595 /* AudioLevel.swift */; };
+		0BA2D1CB929B74FDF41917DF /* KokoroEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9726C80DE6446D27E31C5C3E /* KokoroEngine.swift */; };
+		139D131E78C48D22BBD933A2 /* LockFreeRingBuffer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41C1EBD73CDD73CD8BBB4B0D /* LockFreeRingBuffer.swift */; };
+		13F37F8E4F8E092F0DA9B7B9 /* TTSQueue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FD176634560AFC5BC1B3A77 /* TTSQueue.swift */; };
+		1F1C4EF6FB5DFA581FA011D4 /* VoicePipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49B614806120C42FB331A6AE /* VoicePipeline.swift */; };
+		2EBF1C605BA43995F0B0ED48 /* MLXAudio in Frameworks */ = {isa = PBXBuildFile; productRef = 4FDAD5D17762FDCD256498B7 /* MLXAudio */; };
+		3D1C6A66AA85914696B46E16 /* SpeechEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AFA21B38DEEA5DF95FA6358 /* SpeechEngine.swift */; };
+		532CF52FFAEB75CF81D56EDA /* PipelineState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 773F88DDC7ACBFDD6D0634F9 /* PipelineState.swift */; };
+		5F90972CA7117E29E86DED2C /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FA103DA757DE70A439CECF2 /* AppSettings.swift */; };
+		611F3C30C0903AEE8A92774C /* Sanitizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9B67AD23AC98B1277D1AA4A /* Sanitizer.swift */; };
+		6C4B4500756174FAD1337FBF /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE6CEBB1C20F5802558BE283 /* AppDelegate.swift */; };
+		6E2E92614EACD83A2340F1AE /* PopoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC822E9CECFCDA4A4642600B /* PopoverView.swift */; };
+		70AAD5AEACDCB83447CFBD8E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B928CD055AC230216FB2C9AD /* SettingsView.swift */; };
+		764C4267E8E01CC2BFD07441 /* MenuBarIconView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38DE9E1F196CE2B455561E8E /* MenuBarIconView.swift */; };
+		7F55E630A00D9E92D0DDBEB2 /* WebSearchTool.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61DC024B67569894A0EDD4A0 /* WebSearchTool.swift */; };
+		80046258F723670B7A0488CC /* SentenceChunker.swift in Sources */ = {isa = PBXBuildFile; fileRef = E36D81821567E2CFDE860602 /* SentenceChunker.swift */; };
+		82FC1A2985A396F4F3C4F69D /* SystemInfoTool.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55C5C3EB5C1D3084160C9624 /* SystemInfoTool.swift */; };
+		9A056F372820AC6DE10464CE /* MessageBubble.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F37FCE19E8F5C06E7B13F86 /* MessageBubble.swift */; };
+		A239AD12D046D627B6AC04A4 /* WaveformView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61E5C22DF4D3EA2EB18BCD24 /* WaveformView.swift */; };
+		A2E865FB7B68AEFA8B2A9800 /* ContextManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F33C4E5CD000CC908520500B /* ContextManager.swift */; };
+		A3F4B19099FDA257F0F50813 /* LocalSiriApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFCE1E481169B386BAE2444B /* LocalSiriApp.swift */; };
+		A807F90C23F748159E9BD91E /* OpenAppTool.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10AD28DA5E6CE825D9095E4 /* OpenAppTool.swift */; };
+		A8F037A0A6F00402B33115C1 /* LLMSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8C9A9F4BEB4892392C7E391 /* LLMSession.swift */; };
+		AD37775CA8C4F1ABC856CC23 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 726F0F7DC4B6E8B323446436 /* OnboardingView.swift */; };
+		D018D138524E5E7969B42BF1 /* AudioEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = C31DDE1053C61AE3D0FA4891 /* AudioEngine.swift */; };
+		D9DCE7140F9F4A8ECC95D176 /* TranscriptView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC72C5EA3BC6CDB6B527801A /* TranscriptView.swift */; };
+		D9EDD4F88071D8865A804D34 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46B93863FBE7D1F6819D4E22 /* ChatView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0AFA21B38DEEA5DF95FA6358 /* SpeechEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechEngine.swift; sourceTree = "<group>"; };
+		0C2B00543B4BA8CB48A2D424 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2F1FE2429D0DD04C8B060DC5 /* LocalSiri.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LocalSiri.entitlements; sourceTree = "<group>"; };
+		38DE9E1F196CE2B455561E8E /* MenuBarIconView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarIconView.swift; sourceTree = "<group>"; };
+		41C1EBD73CDD73CD8BBB4B0D /* LockFreeRingBuffer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LockFreeRingBuffer.swift; sourceTree = "<group>"; };
+		46B93863FBE7D1F6819D4E22 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		49B614806120C42FB331A6AE /* VoicePipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoicePipeline.swift; sourceTree = "<group>"; };
+		4FA103DA757DE70A439CECF2 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		55C5C3EB5C1D3084160C9624 /* SystemInfoTool.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemInfoTool.swift; sourceTree = "<group>"; };
+		61DC024B67569894A0EDD4A0 /* WebSearchTool.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebSearchTool.swift; sourceTree = "<group>"; };
+		61E5C22DF4D3EA2EB18BCD24 /* WaveformView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaveformView.swift; sourceTree = "<group>"; };
+		726F0F7DC4B6E8B323446436 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		773F88DDC7ACBFDD6D0634F9 /* PipelineState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PipelineState.swift; sourceTree = "<group>"; };
+		8F37FCE19E8F5C06E7B13F86 /* MessageBubble.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageBubble.swift; sourceTree = "<group>"; };
+		9726C80DE6446D27E31C5C3E /* KokoroEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KokoroEngine.swift; sourceTree = "<group>"; };
+		9FD176634560AFC5BC1B3A77 /* TTSQueue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TTSQueue.swift; sourceTree = "<group>"; };
+		A8C9A9F4BEB4892392C7E391 /* LLMSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LLMSession.swift; sourceTree = "<group>"; };
+		B928CD055AC230216FB2C9AD /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		BD67E8290999435ACCDAF595 /* AudioLevel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioLevel.swift; sourceTree = "<group>"; };
+		C31DDE1053C61AE3D0FA4891 /* AudioEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioEngine.swift; sourceTree = "<group>"; };
+		C9B67AD23AC98B1277D1AA4A /* Sanitizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sanitizer.swift; sourceTree = "<group>"; };
+		CC822E9CECFCDA4A4642600B /* PopoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PopoverView.swift; sourceTree = "<group>"; };
+		D10AD28DA5E6CE825D9095E4 /* OpenAppTool.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAppTool.swift; sourceTree = "<group>"; };
+		DC72C5EA3BC6CDB6B527801A /* TranscriptView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptView.swift; sourceTree = "<group>"; };
+		DE6CEBB1C20F5802558BE283 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		E36D81821567E2CFDE860602 /* SentenceChunker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SentenceChunker.swift; sourceTree = "<group>"; };
+		E3839627A351E1F3DFD4CCD4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F33C4E5CD000CC908520500B /* ContextManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContextManager.swift; sourceTree = "<group>"; };
+		FC47CDBC1989728675B1D197 /* LocalSiri.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LocalSiri.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FFCE1E481169B386BAE2444B /* LocalSiriApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalSiriApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BBC671A6A8BEFF3AB1313AD4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2EBF1C605BA43995F0B0ED48 /* MLXAudio in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		019D029ACAD6759B84820D00 /* LLM */ = {
+			isa = PBXGroup;
+			children = (
+				F33C4E5CD000CC908520500B /* ContextManager.swift */,
+				A8C9A9F4BEB4892392C7E391 /* LLMSession.swift */,
+				C9B67AD23AC98B1277D1AA4A /* Sanitizer.swift */,
+				0E9B020F2E4B9D677D45B041 /* Tools */,
+			);
+			path = LLM;
+			sourceTree = "<group>";
+		};
+		0E9B020F2E4B9D677D45B041 /* Tools */ = {
+			isa = PBXGroup;
+			children = (
+				D10AD28DA5E6CE825D9095E4 /* OpenAppTool.swift */,
+				55C5C3EB5C1D3084160C9624 /* SystemInfoTool.swift */,
+				61DC024B67569894A0EDD4A0 /* WebSearchTool.swift */,
+			);
+			path = Tools;
+			sourceTree = "<group>";
+		};
+		1523809505314C04DD3AA709 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				4FA103DA757DE70A439CECF2 /* AppSettings.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		2FCEB55DC39EDAFEB03FEE33 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FC47CDBC1989728675B1D197 /* LocalSiri.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		45723760D1FB81F438B39340 /* LocalSiri */ = {
+			isa = PBXGroup;
+			children = (
+				DE6CEBB1C20F5802558BE283 /* AppDelegate.swift */,
+				0C2B00543B4BA8CB48A2D424 /* Assets.xcassets */,
+				E3839627A351E1F3DFD4CCD4 /* Info.plist */,
+				2F1FE2429D0DD04C8B060DC5 /* LocalSiri.entitlements */,
+				FFCE1E481169B386BAE2444B /* LocalSiriApp.swift */,
+				6F55A375E2B53523D56EB400 /* Audio */,
+				019D029ACAD6759B84820D00 /* LLM */,
+				8732478801266AAE11412377 /* Onboarding */,
+				DFF3BC0EB495467751C422CC /* Pipeline */,
+				1523809505314C04DD3AA709 /* Settings */,
+				68DC76D621056623601689C3 /* STT */,
+				52DF778E2C05DF9EC3C88B6D /* TTS */,
+				6FB07EAE9260031132AB19CF /* UI */,
+			);
+			path = LocalSiri;
+			sourceTree = "<group>";
+		};
+		52DF778E2C05DF9EC3C88B6D /* TTS */ = {
+			isa = PBXGroup;
+			children = (
+				9726C80DE6446D27E31C5C3E /* KokoroEngine.swift */,
+				E36D81821567E2CFDE860602 /* SentenceChunker.swift */,
+				9FD176634560AFC5BC1B3A77 /* TTSQueue.swift */,
+			);
+			path = TTS;
+			sourceTree = "<group>";
+		};
+		68DC76D621056623601689C3 /* STT */ = {
+			isa = PBXGroup;
+			children = (
+				0AFA21B38DEEA5DF95FA6358 /* SpeechEngine.swift */,
+			);
+			path = STT;
+			sourceTree = "<group>";
+		};
+		6F55A375E2B53523D56EB400 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				C31DDE1053C61AE3D0FA4891 /* AudioEngine.swift */,
+				41C1EBD73CDD73CD8BBB4B0D /* LockFreeRingBuffer.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		6FB07EAE9260031132AB19CF /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				46B93863FBE7D1F6819D4E22 /* ChatView.swift */,
+				38DE9E1F196CE2B455561E8E /* MenuBarIconView.swift */,
+				8F37FCE19E8F5C06E7B13F86 /* MessageBubble.swift */,
+				CC822E9CECFCDA4A4642600B /* PopoverView.swift */,
+				B928CD055AC230216FB2C9AD /* SettingsView.swift */,
+				DC72C5EA3BC6CDB6B527801A /* TranscriptView.swift */,
+				61E5C22DF4D3EA2EB18BCD24 /* WaveformView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		8732478801266AAE11412377 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				726F0F7DC4B6E8B323446436 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		C84228587934B76480ACB82D = {
+			isa = PBXGroup;
+			children = (
+				45723760D1FB81F438B39340 /* LocalSiri */,
+				2FCEB55DC39EDAFEB03FEE33 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DFF3BC0EB495467751C422CC /* Pipeline */ = {
+			isa = PBXGroup;
+			children = (
+				BD67E8290999435ACCDAF595 /* AudioLevel.swift */,
+				773F88DDC7ACBFDD6D0634F9 /* PipelineState.swift */,
+				49B614806120C42FB331A6AE /* VoicePipeline.swift */,
+			);
+			path = Pipeline;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		807EE1EEB26F46FBB44D83CB /* LocalSiri */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9CC539ED2070325FAE00C0F1 /* Build configuration list for PBXNativeTarget "LocalSiri" */;
+			buildPhases = (
+				76FE1DFEFFF4AF7FA187ABA1 /* SwiftLint (optional) */,
+				9F092790299BF54433A56919 /* Sources */,
+				67C14F89C66D138973A93CDF /* Resources */,
+				BBC671A6A8BEFF3AB1313AD4 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LocalSiri;
+			packageProductDependencies = (
+				4FDAD5D17762FDCD256498B7 /* MLXAudio */,
+			);
+			productName = LocalSiri;
+			productReference = FC47CDBC1989728675B1D197 /* LocalSiri.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5E6F6039BD3728AFBD8C4365 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 3C268757322D695D72286406 /* Build configuration list for PBXProject "LocalSiri" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = C84228587934B76480ACB82D;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				33911132FFFF705E0DD45639 /* XCRemoteSwiftPackageReference "mlx-audio-swift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2FCEB55DC39EDAFEB03FEE33 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				807EE1EEB26F46FBB44D83CB /* LocalSiri */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		67C14F89C66D138973A93CDF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				05055AF480E9151F7850474B /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		76FE1DFEFFF4AF7FA187ABA1 /* SwiftLint (optional) */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "SwiftLint (optional)";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "if which swiftlint > /dev/null; then\n  swiftlint\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9F092790299BF54433A56919 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6C4B4500756174FAD1337FBF /* AppDelegate.swift in Sources */,
+				5F90972CA7117E29E86DED2C /* AppSettings.swift in Sources */,
+				D018D138524E5E7969B42BF1 /* AudioEngine.swift in Sources */,
+				082A8AF1E30D73F77E147CB1 /* AudioLevel.swift in Sources */,
+				D9EDD4F88071D8865A804D34 /* ChatView.swift in Sources */,
+				A2E865FB7B68AEFA8B2A9800 /* ContextManager.swift in Sources */,
+				0BA2D1CB929B74FDF41917DF /* KokoroEngine.swift in Sources */,
+				A8F037A0A6F00402B33115C1 /* LLMSession.swift in Sources */,
+				A3F4B19099FDA257F0F50813 /* LocalSiriApp.swift in Sources */,
+				139D131E78C48D22BBD933A2 /* LockFreeRingBuffer.swift in Sources */,
+				764C4267E8E01CC2BFD07441 /* MenuBarIconView.swift in Sources */,
+				9A056F372820AC6DE10464CE /* MessageBubble.swift in Sources */,
+				AD37775CA8C4F1ABC856CC23 /* OnboardingView.swift in Sources */,
+				A807F90C23F748159E9BD91E /* OpenAppTool.swift in Sources */,
+				532CF52FFAEB75CF81D56EDA /* PipelineState.swift in Sources */,
+				6E2E92614EACD83A2340F1AE /* PopoverView.swift in Sources */,
+				611F3C30C0903AEE8A92774C /* Sanitizer.swift in Sources */,
+				80046258F723670B7A0488CC /* SentenceChunker.swift in Sources */,
+				70AAD5AEACDCB83447CFBD8E /* SettingsView.swift in Sources */,
+				3D1C6A66AA85914696B46E16 /* SpeechEngine.swift in Sources */,
+				82FC1A2985A396F4F3C4F69D /* SystemInfoTool.swift in Sources */,
+				13F37F8E4F8E092F0DA9B7B9 /* TTSQueue.swift in Sources */,
+				D9DCE7140F9F4A8ECC95D176 /* TranscriptView.swift in Sources */,
+				1F1C4EF6FB5DFA581FA011D4 /* VoicePipeline.swift in Sources */,
+				A239AD12D046D627B6AC04A4 /* WaveformView.swift in Sources */,
+				7F55E630A00D9E92D0DDBEB2 /* WebSearchTool.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0C38DF040EFFFD0C9250E1FA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		4688797BCAF0A7C3776932D6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = LocalSiri/LocalSiri.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = LocalSiri/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				OTHER_SWIFT_FLAGS = "-DDEBUG";
+				PRODUCT_BUNDLE_IDENTIFIER = com.localsiri.app;
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = targeted;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		7D6DF8A1CCF46902E7BC4304 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7E43DCA513598B5CEEE47908 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = LocalSiri/LocalSiri.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = LocalSiri/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				OTHER_SWIFT_FLAGS = "-warnings-as-errors";
+				PRODUCT_BUNDLE_IDENTIFIER = com.localsiri.app;
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = targeted;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3C268757322D695D72286406 /* Build configuration list for PBXProject "LocalSiri" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7D6DF8A1CCF46902E7BC4304 /* Debug */,
+				0C38DF040EFFFD0C9250E1FA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9CC539ED2070325FAE00C0F1 /* Build configuration list for PBXNativeTarget "LocalSiri" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4688797BCAF0A7C3776932D6 /* Debug */,
+				7E43DCA513598B5CEEE47908 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		33911132FFFF705E0DD45639 /* XCRemoteSwiftPackageReference "mlx-audio-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Blaizzy/mlx-audio-swift";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4FDAD5D17762FDCD256498B7 /* MLXAudio */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 33911132FFFF705E0DD45639 /* XCRemoteSwiftPackageReference "mlx-audio-swift" */;
+			productName = MLXAudio;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 5E6F6039BD3728AFBD8C4365 /* Project object */;
+}

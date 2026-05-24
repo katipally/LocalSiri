@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Microphone access for continuous VAD -->
+    <key>com.apple.security.device.audio-input</key>
+    <true/>
+    <!-- On-device speech recognition (SpeechAnalyzer) -->
+    <key>com.apple.developer.speech-recognition</key>
+    <true/>
+    <!-- Network client for potential future web features; needed for SPM package resolution -->
+    <key>com.apple.security.network.client</key>
+    <true/>
+    <!-- Hardened runtime — required for notarization -->
+    <key>com.apple.security.cs.allow-jit</key>
+    <false/>
+</dict>
+</plist>
